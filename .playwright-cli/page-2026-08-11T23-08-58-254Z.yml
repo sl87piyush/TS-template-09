@@ -1,0 +1,99 @@
+- generic [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e5]:
+      - navigation [ref=e6]:
+        - list [ref=e7]:
+          - listitem [ref=e8]:
+            - link "Shop Merch" [ref=e9] [cursor=pointer]:
+              - /url: https://www.lamannabakery.com/merch
+      - link "Lamanna" [ref=e12] [cursor=pointer]:
+        - /url: https://www.lamannabakery.com
+      - navigation [ref=e90]:
+        - list [ref=e91]:
+          - listitem [ref=e92]:
+            - link "Order online" [ref=e93] [cursor=pointer]:
+              - /url: https://lamannas.ambassador.ai/
+  - generic [ref=e97]:
+    - img "home-of-the-big-slice" [ref=e105]
+    - generic [ref=e108]:
+      - img "heat-waves-left-straight" [ref=e113]
+      - img "big-slice" [ref=e118]
+      - img "heat-waves-right-straight" [ref=e123]
+    - generic [ref=e134]:
+      - img "holy-floating-cannolis" [ref=e146]
+      - generic [ref=e147]:
+        - img "pizza-slice" [ref=e152]
+        - generic [ref=e156]:
+          - paragraph [ref=e159]: From the heart of Monteleone di Puglia to our grandparent’s vineyard in Sicily, we’ve drawn on generations of authentic family recipes mixed with contemporary ideas. We think Food should be delicious, fun and adventurous
+          - link "ORDER NOW" [ref=e163] [cursor=pointer]:
+            - /url: https://lamannas.ambassador.ai
+        - img "chefs-kiss" [ref=e170]
+    - generic [ref=e187]:
+      - paragraph [ref=e192]: "Featured in:"
+      - img "logos" [ref=e200]
+    - generic [ref=e210]:
+      - generic [ref=e212]:
+        - generic [ref=e213]: Nutella® Gelato
+        - generic [ref=e216]: Big Slice Pepperoni
+        - generic [ref=e219]: Round Pizza
+        - generic [ref=e222]: Lobster Tail
+        - generic [ref=e225]: Arancini
+        - generic [ref=e228]: Bombe
+        - generic [ref=e231]: Big Slice Formaggio
+        - generic [ref=e234]: Cannoli
+        - generic [ref=e237]: Big Slice Birthday Cake
+        - generic [ref=e240]: Strawberry Sfoglia
+        - generic [ref=e243]: Sandwiches
+        - generic [ref=e246]: Big Slice Chocolate Chip Cookie
+        - generic [ref=e249]: Strawberry Shortcake Donut
+      - button "Previous" [ref=e252] [cursor=pointer]
+      - button "Next" [ref=e253] [cursor=pointer]
+    - generic [ref=e279]:
+      - img "pizza-stack-left" [ref=e284]
+      - generic [ref=e288]:
+        - paragraph [ref=e293]: Choose from an assortment of our most popular items from lasagna, pizza, lobster tails, cannoli, gelato, Sfoglia, and so much more....
+        - link "VIEW MENU" [ref=e297] [cursor=pointer]:
+          - /url: https://lamannas.ambassador.ai
+      - img "pizza-stack-right" [ref=e304]
+    - generic [ref=e330]:
+      - generic [ref=e332]:
+        - paragraph [ref=e337]: Let us make your next event extra special with items from our catering menu.
+        - link "REQUEST QUOTE" [ref=e341] [cursor=pointer]:
+          - /url: mailto:lamannacatering@bell.net
+      - img "LAMANNA-lasagna" [ref=e346]
+    - generic [ref=e349]:
+      - img "home-merch-samples" [ref=e354]
+      - generic [ref=e356]:
+        - paragraph [ref=e361]: Check out some of our coolest merchandise and products.
+        - link "SHOP MERCH" [ref=e365] [cursor=pointer]:
+          - /url: https://www.lamannabakery.com/merch
+    - link [ref=e372] [cursor=pointer]:
+      - /url: https://www.instagram.com/lamannabakery/
+    - generic [ref=e385]:
+      - img "lamannas-logo-full-tan" [ref=e391]
+      - link [ref=e396] [cursor=pointer]:
+        - /url: tel:4162872020
+      - generic [ref=e400]:
+        - heading [level=3] [ref=e403]:
+          - link "6758 Kingston Rd, Toronto, Ontario M1B1G8 Canada" [ref=e405] [cursor=pointer]:
+            - /url: https://www.google.com/maps/place/Lamanna's+Bakery/@43.7984704,-79.1503835,17z/data=!4m13!1m7!3m6!1s0x89d4dbd1eb9b87d1:0x42ab0c65e19fe5aa!2s6758+Kingston+Rd,+Scarborough,+ON+M1B+1G8,+Canada!3b1!8m2!3d43.7984704!4d-79.1481948!3m4!1s0x89d4dbd1c2d76d3d:0x7cfb04f120fc6022!8m2!3d43.7979083!4d-79.1485997
+        - list [ref=e410]:
+          - listitem [ref=e411]:
+            - link [ref=e412] [cursor=pointer]:
+              - /url: https://www.instagram.com/lamannabakery
+          - listitem [ref=e415]:
+            - link [ref=e416] [cursor=pointer]:
+              - /url: https://www.facebook.com/LamannaBakery
+          - listitem [ref=e419]:
+            - link [ref=e420] [cursor=pointer]:
+              - /url: https://www.pinterest.com/LamannaBakery
+          - listitem [ref=e423]:
+            - link [ref=e424] [cursor=pointer]:
+              - /url: https://twitter.com/LamannaBakery
+          - listitem [ref=e427]:
+            - link [ref=e428] [cursor=pointer]:
+              - /url: https://www.youtube.com/user/LamannaBakery
+          - listitem [ref=e431]:
+            - link [ref=e432] [cursor=pointer]:
+              - /url: https://lamannabakery.tumblr.com
+        - paragraph [ref=e437]: © 2022 by Lamanna's Bakery.

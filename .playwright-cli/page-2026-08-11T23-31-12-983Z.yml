@@ -1,0 +1,96 @@
+- generic [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]: 100% eggless patisserie
+      - generic [ref=e7]: Jodhpur · Jaipur
+    - banner [ref=e8]:
+      - navigation "Main navigation" [ref=e9]:
+        - link "Petit Paris home" [ref=e14] [cursor=pointer]:
+          - /url: "#home"
+          - img "Petit Paris by Pastry Chef Sahil" [ref=e15]
+        - generic:
+          - button "Open order bag" [ref=e25] [cursor=pointer]
+          - button "Open menu" [active] [ref=e330] [cursor=pointer]
+    - main [ref=e30]:
+      - generic [ref=e362]:
+        - link "← Back to menu" [ref=e363] [cursor=pointer]:
+          - /url: "#menu"
+        - generic [ref=e364]:
+          - generic [ref=e365]:
+            - img "Cheesecakes editorial preview" [ref=e366]
+            - generic [ref=e367]: Catalogue preview
+          - generic [ref=e368]:
+            - paragraph [ref=e369]: Petit Paris selection
+            - heading "Cheesecakes" [level=1] [ref=e370]
+            - paragraph [ref=e371]: Slow, creamy and worth sharing.
+            - generic [ref=e372]:
+              - text: Live menu data pending
+              - paragraph [ref=e373]: Price, sizes, ingredients, allergens and availability will be shown here after verified catalogue data is connected.
+            - link "Check availability" [ref=e374] [cursor=pointer]:
+              - /url: "#order"
+            - generic [ref=e377]:
+              - generic [ref=e378]:
+                - strong [ref=e379]: 100% eggless
+                - generic [ref=e380]: Made in the Petit Paris kitchen
+              - generic [ref=e381]:
+                - strong [ref=e382]: Need help?
+                - generic [ref=e383]: Ask the store about servings or customisation.
+    - contentinfo [ref=e285]:
+      - generic [ref=e286]:
+        - img "Petit Paris pastry characters arriving at a glowing Paris patisserie after dark" [ref=e288]
+        - generic [ref=e289]: ✦
+        - generic [ref=e290]: ♡
+        - generic [ref=e291]: ✧
+        - generic [ref=e292]:
+          - generic [ref=e293]:
+            - generic [ref=e294]:
+              - img "Petit Paris by Pastry Chef Sahil" [ref=e295]
+              - paragraph [ref=e296]: 100% eggless patisserie
+            - generic [ref=e297]: Everyday deserves dessert.
+          - navigation "Footer navigation" [ref=e298]:
+            - generic [ref=e299]:
+              - heading "Discover" [level=2] [ref=e300]
+              - link "Menu" [ref=e301] [cursor=pointer]:
+                - /url: "#menu"
+              - link "Our Story" [ref=e302] [cursor=pointer]:
+                - /url: "#story"
+              - link "Locations" [ref=e303] [cursor=pointer]:
+                - /url: "#locations"
+              - link "Journal" [ref=e304] [cursor=pointer]:
+                - /url: "#journal"
+            - generic [ref=e305]:
+              - heading "Celebrate" [level=2] [ref=e306]
+              - link "Gifting" [ref=e307] [cursor=pointer]:
+                - /url: "#gifting"
+              - link "Catering" [ref=e308] [cursor=pointer]:
+                - /url: "#catering"
+              - link "Order Online" [ref=e309] [cursor=pointer]:
+                - /url: "#order"
+              - link "FAQ" [ref=e310] [cursor=pointer]:
+                - /url: "#faq"
+            - generic [ref=e311]:
+              - heading "Find us" [level=2] [ref=e312]
+              - link "Jodhpur" [ref=e313] [cursor=pointer]:
+                - /url: "#locations"
+              - link "Jaipur" [ref=e314] [cursor=pointer]:
+                - /url: "#locations"
+              - link "Instagram ↗" [ref=e315] [cursor=pointer]:
+                - /url: https://instagram.com/petitparisofficial
+        - generic [ref=e316]:
+          - generic [ref=e317]: One last sweet thing
+          - strong [ref=e318]:
+            - text: See you tomorrow,
+            - emphasis [ref=e320]: Paris.
+          - link "Save me a dessert" [ref=e321] [cursor=pointer]:
+            - /url: "#order"
+      - generic [ref=e324]:
+        - generic [ref=e325]: © 2026 Petit Paris
+        - generic [ref=e326]: By Pastry Chef Sahil
+        - generic [ref=e327]:
+          - link "Contact" [ref=e328] [cursor=pointer]:
+            - /url: "#contact"
+          - text: ·
+          - link "FAQ" [ref=e329] [cursor=pointer]:
+            - /url: "#faq"

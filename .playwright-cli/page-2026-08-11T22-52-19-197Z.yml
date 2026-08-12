@@ -1,0 +1,126 @@
+- generic [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]: 100% eggless patisserie
+      - generic [ref=e7]: Jodhpur · Jaipur
+    - banner [ref=e8]:
+      - navigation "Main navigation" [ref=e9]:
+        - link "Petit Paris home" [ref=e14] [cursor=pointer]:
+          - /url: "#home"
+          - img "Petit Paris by Pastry Chef Sahil" [ref=e15]
+        - generic [ref=e16]:
+          - button "Open order bag" [active] [ref=e25] [cursor=pointer]
+          - button "Open menu" [ref=e299] [cursor=pointer]
+    - main [ref=e30]:
+      - generic [ref=e331]:
+        - paragraph [ref=e332]: 100% eggless menu
+        - heading [level=1] [ref=e333]:
+          - text: The pastry
+          - emphasis [ref=e334]: counter.
+        - paragraph [ref=e335]: Browse the families below. Live items, prices and availability will appear when the store catalogue is connected.
+        - generic [ref=e336]: ♡
+      - generic [ref=e337]:
+        - generic "Filter menu" [ref=e338]:
+          - button "All" [ref=e339] [cursor=pointer]
+          - button "Cakes" [ref=e340] [cursor=pointer]
+          - button "Cheesecakes" [ref=e341] [cursor=pointer]
+          - button "Tres Leches" [ref=e342] [cursor=pointer]
+          - button "Cookie Tins" [ref=e343] [cursor=pointer]
+        - generic [ref=e344]:
+          - article [ref=e345]:
+            - link "View Celebration Cakes" [ref=e346] [cursor=pointer]:
+              - /url: "#product/celebration-cakes"
+              - generic [ref=e347]: Petit favourite
+            - generic [ref=e352]:
+              - heading "Celebration Cakes" [level=3] [ref=e353]
+              - paragraph [ref=e354]: Made for the table, and the photos after.
+          - article [ref=e355]:
+            - link "View Cheesecakes" [ref=e356] [cursor=pointer]:
+              - /url: "#product/cheesecakes"
+            - generic [ref=e361]:
+              - heading "Cheesecakes" [level=3] [ref=e362]
+              - paragraph [ref=e363]: Slow, creamy and worth sharing.
+          - article [ref=e364]:
+            - link "View Tres Leches" [ref=e365] [cursor=pointer]:
+              - /url: "#product/tres-leches"
+            - generic [ref=e370]:
+              - heading "Tres Leches" [level=3] [ref=e371]
+              - paragraph [ref=e372]: Soft, chilled and quietly irresistible.
+          - article [ref=e373]:
+            - link "View Cookie Tins" [ref=e374] [cursor=pointer]:
+              - /url: "#product/cookie-tins"
+            - generic [ref=e379]:
+              - heading "Cookie Tins" [level=3] [ref=e380]
+              - paragraph [ref=e381]: A little something for later.
+          - article [ref=e382]:
+            - link "View Macarons" [ref=e383] [cursor=pointer]:
+              - /url: "#product/macarons"
+            - generic [ref=e388]:
+              - heading "Macarons" [level=3] [ref=e389]
+              - paragraph [ref=e390]: Parisian colour in one delicate bite.
+          - article [ref=e391]:
+            - link "View Gifting" [ref=e392] [cursor=pointer]:
+              - /url: "#product/gifting"
+            - generic [ref=e397]:
+              - heading "Gifting" [level=3] [ref=e398]
+              - paragraph [ref=e399]: Wrapped beautifully. Remembered easily.
+        - paragraph [ref=e403]:
+          - strong [ref=e404]: Catalogue preview
+          - text: — no prices or availability have been invented. Connect real store data here before launch.
+    - contentinfo [ref=e268]:
+      - generic [ref=e269]:
+        - generic [ref=e270]:
+          - img "Petit Paris by Pastry Chef Sahil" [ref=e271]
+          - paragraph [ref=e272]: 100% eggless patisserie
+          - generic [ref=e273]: Everyday deserves dessert.
+        - generic [ref=e274]:
+          - heading "Discover" [level=3] [ref=e275]
+          - link "Menu" [ref=e276] [cursor=pointer]:
+            - /url: "#menu"
+          - link "Our Story" [ref=e277] [cursor=pointer]:
+            - /url: "#story"
+          - link "Locations" [ref=e278] [cursor=pointer]:
+            - /url: "#locations"
+          - link "Journal" [ref=e279] [cursor=pointer]:
+            - /url: "#journal"
+        - generic [ref=e280]:
+          - heading "Celebrate" [level=3] [ref=e281]
+          - link "Gifting" [ref=e282] [cursor=pointer]:
+            - /url: "#gifting"
+          - link "Catering" [ref=e283] [cursor=pointer]:
+            - /url: "#catering"
+          - link "Order Online" [ref=e284] [cursor=pointer]:
+            - /url: "#order"
+          - link "FAQ" [ref=e285] [cursor=pointer]:
+            - /url: "#faq"
+        - generic [ref=e286]:
+          - heading "Find us" [level=3] [ref=e287]
+          - link "Jodhpur" [ref=e288] [cursor=pointer]:
+            - /url: "#locations"
+          - link "Jaipur" [ref=e289] [cursor=pointer]:
+            - /url: "#locations"
+          - link "@petitparisofficial" [ref=e290] [cursor=pointer]:
+            - /url: https://instagram.com/petitparisofficial
+      - img "Petit Paris illustrated Paris skyline with patisserie storefronts" [ref=e292]
+      - generic [ref=e293]:
+        - generic [ref=e294]: © 2026 Petit Paris
+        - generic [ref=e295]: By Pastry Chef Sahil
+        - generic [ref=e296]:
+          - link "Contact" [ref=e297] [cursor=pointer]:
+            - /url: "#contact"
+          - text: ·
+          - link "FAQ" [ref=e298] [cursor=pointer]:
+            - /url: "#faq"
+    - dialog "Order bag" [ref=e405]:
+      - button "Close" [ref=e406] [cursor=pointer]
+      - complementary [ref=e407]:
+        - generic [ref=e408]:
+          - heading "Your order bag" [level=2] [ref=e409]
+          - button "Close" [ref=e410] [cursor=pointer]
+        - generic [ref=e413]:
+          - heading "Nothing in the bag yet." [level=3] [ref=e417]
+          - paragraph [ref=e418]: Live products and prices are still waiting for the verified store catalogue.
+          - link "Explore the menu" [ref=e419] [cursor=pointer]:
+            - /url: "#menu"

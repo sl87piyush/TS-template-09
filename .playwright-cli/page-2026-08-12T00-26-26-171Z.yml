@@ -1,0 +1,311 @@
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]: 100% eggless patisserie
+      - generic [ref=e6]: ♡
+      - generic [ref=e7]: Jodhpur · Jaipur
+    - banner [ref=e8]:
+      - navigation "Main navigation" [ref=e9]:
+        - generic [ref=e10]:
+          - link "Home" [ref=e11] [cursor=pointer]:
+            - /url: "#home"
+          - link "Menu" [ref=e12] [cursor=pointer]:
+            - /url: "#menu"
+          - link "Our Story" [ref=e13] [cursor=pointer]:
+            - /url: "#story"
+        - link "Petit Paris home" [ref=e14] [cursor=pointer]:
+          - /url: "#home"
+          - img "Petit Paris" [ref=e15]
+        - generic [ref=e16]:
+          - generic [ref=e17]:
+            - link "Locations" [ref=e18] [cursor=pointer]:
+              - /url: "#locations"
+            - link "Catering" [ref=e19] [cursor=pointer]:
+              - /url: "#catering"
+            - link "Journal" [ref=e20] [cursor=pointer]:
+              - /url: "#journal"
+          - button "Search" [ref=e21] [cursor=pointer]
+          - button "Open order bag" [ref=e25] [cursor=pointer]
+          - link "Order online" [ref=e29] [cursor=pointer]:
+            - /url: "#order"
+    - main [ref=e30]:
+      - region [ref=e31]:
+        - img "Petit Paris illustrated stationery with framed patisserie portraits, striped borders and lace details" [ref=e33]
+        - generic [ref=e35]:
+          - generic [ref=e36]: Postcard no. 01 · Paris at first light
+          - generic [ref=e37]: Bonjour, dessert lovers
+          - heading [level=1] [ref=e38]:
+            - text: A little Paris.
+            - emphasis [ref=e39]: A lot of dessert.
+          - paragraph [ref=e40]: Modern French-inspired, 100% eggless desserts made by Pastry Chef Sahil.
+          - generic [ref=e41]:
+            - link "Explore the menu" [ref=e42] [cursor=pointer]:
+              - /url: "#menu"
+            - link "Order online" [ref=e45] [cursor=pointer]:
+              - /url: "#order"
+        - link "Find us in Jodhpur & Jaipur" [ref=e48] [cursor=pointer]:
+          - /url: "#locations"
+          - generic [ref=e52]:
+            - generic [ref=e53]: Find us in
+            - text: Jodhpur & Jaipur
+      - generic [ref=e56]:
+        - generic: PP
+        - paragraph [ref=e57]: The Petit Paris way
+        - heading [level=2] [ref=e58]:
+          - text: Everyday deserves
+          - emphasis [ref=e59]: dessert.
+        - paragraph [ref=e60]: A modern French-inspired patisserie, created by Pastry Chef Sahil and made entirely eggless. For birthdays, breakups and beautifully ordinary Tuesdays.
+        - generic [ref=e61]: made with care
+      - region [ref=e63]:
+        - generic [ref=e64]:
+          - generic [ref=e65]:
+            - paragraph [ref=e66]: From the pastry counter
+            - heading [level=2] [ref=e67]:
+              - text: The Petit
+              - emphasis [ref=e68]: favourites
+          - paragraph [ref=e69]: Meet the families everyone comes back for. Live items and prices will appear when the store catalogue is connected.
+        - generic [ref=e70]:
+          - article [ref=e71]:
+            - link "View Celebration Cakes" [ref=e72] [cursor=pointer]:
+              - /url: "#product/celebration-cakes"
+              - img "Celebration Cakes from the Petit Paris pastry counter" [ref=e73]
+              - generic [ref=e74]: Petit favourite
+            - generic [ref=e78]:
+              - generic [ref=e79]:
+                - heading "Celebration Cakes" [level=3] [ref=e80]
+                - paragraph [ref=e81]: Made for the table, and the photos after.
+              - link "View selection" [ref=e82] [cursor=pointer]:
+                - /url: "#product/celebration-cakes"
+          - article [ref=e83]:
+            - link "View Cheesecakes" [ref=e84] [cursor=pointer]:
+              - /url: "#product/cheesecakes"
+              - img "Cheesecakes from the Petit Paris pastry counter" [ref=e85]
+            - generic [ref=e89]:
+              - generic [ref=e90]:
+                - heading "Cheesecakes" [level=3] [ref=e91]
+                - paragraph [ref=e92]: Slow, creamy and worth sharing.
+              - link "View selection" [ref=e93] [cursor=pointer]:
+                - /url: "#product/cheesecakes"
+          - article [ref=e94]:
+            - link "View Tres Leches" [ref=e95] [cursor=pointer]:
+              - /url: "#product/tres-leches"
+              - img "Tres Leches from the Petit Paris pastry counter" [ref=e96]
+            - generic [ref=e100]:
+              - generic [ref=e101]:
+                - heading "Tres Leches" [level=3] [ref=e102]
+                - paragraph [ref=e103]: Soft, chilled and quietly irresistible.
+              - link "View selection" [ref=e104] [cursor=pointer]:
+                - /url: "#product/tres-leches"
+          - article [ref=e105]:
+            - link "View Cookie Tins" [ref=e106] [cursor=pointer]:
+              - /url: "#product/cookie-tins"
+              - img "Cookie Tins from the Petit Paris pastry counter" [ref=e107]
+            - generic [ref=e111]:
+              - generic [ref=e112]:
+                - heading "Cookie Tins" [level=3] [ref=e113]
+                - paragraph [ref=e114]: A little something for later.
+              - link "View selection" [ref=e115] [cursor=pointer]:
+                - /url: "#product/cookie-tins"
+        - link "See the full menu" [ref=e117] [cursor=pointer]:
+          - /url: "#menu"
+      - region [ref=e120]:
+        - generic [ref=e122]:
+          - generic [ref=e123]: Croissant concierge · Macaron muse · Cake courier · Dessert district ·
+          - generic [ref=e124]: Croissant concierge · Macaron muse · Cake courier · Dessert district ·
+        - generic [ref=e125]:
+          - generic [ref=e126]:
+            - img "Petit Paris croissant, macaron and cake characters walking through an illustrated Paris" [ref=e127]
+            - generic [ref=e128]:
+              - generic [ref=e129]: Postcard no. 07
+              - heading [level=2] [ref=e130]:
+                - text: Meet the
+                - emphasis [ref=e131]: Petit cast.
+              - paragraph [ref=e132]: In this city, every dessert has somewhere fabulous to be.
+            - generic [ref=e133]: Petit Paris
+          - generic [ref=e135]:
+            - paragraph [ref=e136]: Choose your arrondissement
+            - link "01 Celebration Cakes" [ref=e137] [cursor=pointer]:
+              - /url: "#product/celebration-cakes"
+              - generic [ref=e138]: "01"
+              - text: Celebration Cakes
+            - link "02 Cheesecakes" [ref=e141] [cursor=pointer]:
+              - /url: "#product/cheesecakes"
+              - generic [ref=e142]: "02"
+              - text: Cheesecakes
+            - link "03 Tres Leches" [ref=e145] [cursor=pointer]:
+              - /url: "#product/tres-leches"
+              - generic [ref=e146]: "03"
+              - text: Tres Leches
+            - link "04 Cookie Tins" [ref=e149] [cursor=pointer]:
+              - /url: "#product/cookie-tins"
+              - generic [ref=e150]: "04"
+              - text: Cookie Tins
+            - link "05 Macarons" [ref=e153] [cursor=pointer]:
+              - /url: "#product/macarons"
+              - generic [ref=e154]: "05"
+              - text: Macarons
+            - link "06 Gifting" [ref=e157] [cursor=pointer]:
+              - /url: "#product/gifting"
+              - generic [ref=e158]: "06"
+              - text: Gifting
+      - region [ref=e161]:
+        - generic [ref=e162]:
+          - img "Petit Paris illustrated Paris skyline" [ref=e164]
+          - generic [ref=e165]: 100%eggless
+        - generic [ref=e167]:
+          - paragraph [ref=e168]: By Pastry Chef Sahil
+          - heading [level=2] [ref=e169]:
+            - text: French spirit.
+            - emphasis [ref=e170]: Made here.
+          - paragraph [ref=e171]: "Petit Paris began with a simple belief: beautiful patisserie should feel special, never distant. The craft is French-inspired; the welcome is warm; every dessert is 100% eggless."
+          - blockquote [ref=e172]: “Good days deserve cake. Bad days probably need it more.”
+          - link "Our story" [ref=e173] [cursor=pointer]:
+            - /url: "#story"
+      - generic [ref=e177]:
+        - generic [ref=e178]: a note from Paris
+        - heading [level=2] [ref=e179]:
+          - text: Made for moments
+          - emphasis [ref=e180]: worth remembering.
+      - region [ref=e183]:
+        - generic [ref=e184]:
+          - paragraph [ref=e185]: The sweetest corner of the internet
+          - heading [level=2] [ref=e186]:
+            - text: Loved by a very
+            - emphasis [ref=e187]: sweet community.
+          - paragraph [ref=e188]:
+            - strong [ref=e189]: 100K+
+            - text: people follow along for new bakes, big celebrations and small reasons to have dessert.
+          - link "Follow @petitparisofficial" [ref=e190] [cursor=pointer]:
+            - /url: https://instagram.com/petitparisofficial
+        - generic [ref=e196]:
+          - figure [ref=e197]:
+            - img "A joyful Petit Paris celebration table" [ref=e198]
+          - figure [ref=e199]:
+            - img "Petit Paris dessert illustration pattern" [ref=e200]
+          - figure [ref=e201]:
+            - img "Petit Paris skyline illustration" [ref=e202]
+          - generic [ref=e203]: madefor sharing ♡
+      - region [ref=e205]:
+        - generic [ref=e206]:
+          - generic [ref=e207]:
+            - paragraph [ref=e208]: Come say bonjour
+            - heading [level=2] [ref=e209]:
+              - text: Your little Paris,
+              - emphasis [ref=e210]: closer than you think.
+          - paragraph [ref=e211]: Drop in for a celebration cake, a quiet treat, or simply because you were nearby.
+        - generic [ref=e212]:
+          - article [ref=e213]:
+            - generic [ref=e214]: "01"
+            - generic [ref=e215]:
+              - heading "Jodhpur" [level=3] [ref=e216]
+              - paragraph [ref=e217]: 5, Gole Building, Nai Sarak, Jodhpur, Rajasthan 342001
+            - link "Get directions" [ref=e218] [cursor=pointer]:
+              - /url: https://www.google.com/maps/search/?api=1&query=5%2C%20Gole%20Building%2C%20Nai%20Sarak%2C%20Jodhpur%2C%20Rajasthan%20342001
+          - article [ref=e221]:
+            - generic [ref=e222]: "02"
+            - generic [ref=e223]:
+              - heading "Jaipur" [level=3] [ref=e224]
+              - paragraph [ref=e225]: C-59, Patrika Gate, Jawahar Circle, Jaipur, Rajasthan 302017
+            - link "Get directions" [ref=e226] [cursor=pointer]:
+              - /url: https://www.google.com/maps/search/?api=1&query=C-59%2C%20Patrika%20Gate%2C%20Jawahar%20Circle%2C%20Jaipur%2C%20Rajasthan%20302017
+      - region [ref=e229]:
+        - generic [ref=e230]:
+          - generic [ref=e231]:
+            - generic [ref=e232]: good idea
+            - heading [level=2] [ref=e233]:
+              - text: Dessert is closer
+              - emphasis [ref=e234]: than you think.
+            - paragraph [ref=e235]: Choose your city to continue. Delivery-platform links can be connected when available.
+          - generic [ref=e236]:
+            - generic [ref=e237]: Where are you ordering?
+            - combobox "Where are you ordering?" [ref=e242] [cursor=pointer]:
+              - option "Jodhpur" [selected]
+              - option "Jaipur"
+            - button "Continue to order" [ref=e245] [cursor=pointer]
+            - generic [ref=e248]: No payment or order is placed on this preview site.
+      - region [ref=e249]:
+        - generic [ref=e250]:
+          - img "A ribbon-tied Petit Paris dessert tin and gift packaging" [ref=e251]
+          - generic [ref=e252]: For birthdays,big news &just because.
+        - generic [ref=e255]:
+          - paragraph [ref=e256]: Petit presents
+          - heading [level=2] [ref=e257]:
+            - text: Gifts with very
+            - emphasis [ref=e258]: good taste.
+          - paragraph [ref=e259]: Thoughtful dessert boxes for celebrations, festivals, teams and people who deserve something sweet.
+          - list [ref=e260]:
+            - listitem [ref=e261]: Celebration boxes
+            - listitem [ref=e264]: Corporate & festive gifting
+            - listitem [ref=e267]: Custom enquiries
+          - link "Explore gifting" [ref=e270] [cursor=pointer]:
+            - /url: "#gifting"
+      - generic [ref=e274]:
+        - generic [ref=e275]:
+          - generic [ref=e276]: Stay in touch
+          - heading "Sweet things, straight to your inbox." [level=2] [ref=e277]: Sweet things,straight to your inbox.
+          - paragraph [ref=e278]: New bakes, seasonal drops and little surprises.
+        - generic [ref=e279]:
+          - generic [ref=e280]: Email address
+          - generic [ref=e281]:
+            - textbox "Email address" [ref=e282]:
+              - /placeholder: you@example.com
+            - button "Join the newsletter" [ref=e283] [cursor=pointer]
+    - contentinfo [ref=e286]:
+      - generic [ref=e287]:
+        - img "Petit Paris pastry characters arriving at a glowing Paris patisserie after dark" [ref=e289]
+        - generic [ref=e290]: ✦
+        - generic [ref=e291]: ♡
+        - generic [ref=e292]: ✧
+        - generic [ref=e293]:
+          - generic [ref=e294]:
+            - generic [ref=e295]:
+              - img "Petit Paris" [ref=e296]
+              - paragraph [ref=e297]: 100% eggless patisserie
+            - generic [ref=e298]: Everyday deserves dessert.
+          - navigation "Footer navigation" [ref=e299]:
+            - generic [ref=e300]:
+              - heading "Discover" [level=2] [ref=e301]
+              - link "Menu" [ref=e302] [cursor=pointer]:
+                - /url: "#menu"
+              - link "Our Story" [ref=e303] [cursor=pointer]:
+                - /url: "#story"
+              - link "Locations" [ref=e304] [cursor=pointer]:
+                - /url: "#locations"
+              - link "Journal" [ref=e305] [cursor=pointer]:
+                - /url: "#journal"
+            - generic [ref=e306]:
+              - heading "Celebrate" [level=2] [ref=e307]
+              - link "Gifting" [ref=e308] [cursor=pointer]:
+                - /url: "#gifting"
+              - link "Catering" [ref=e309] [cursor=pointer]:
+                - /url: "#catering"
+              - link "Order Online" [ref=e310] [cursor=pointer]:
+                - /url: "#order"
+              - link "FAQ" [ref=e311] [cursor=pointer]:
+                - /url: "#faq"
+            - generic [ref=e312]:
+              - heading "Find us" [level=2] [ref=e313]
+              - link "Jodhpur" [ref=e314] [cursor=pointer]:
+                - /url: "#locations"
+              - link "Jaipur" [ref=e315] [cursor=pointer]:
+                - /url: "#locations"
+              - link "Instagram ↗" [ref=e316] [cursor=pointer]:
+                - /url: https://instagram.com/petitparisofficial
+        - generic [ref=e317]:
+          - generic [ref=e318]: One last sweet thing
+          - strong [ref=e319]:
+            - text: See you tomorrow,
+            - emphasis [ref=e321]: Paris.
+          - link "Save me a dessert" [ref=e322] [cursor=pointer]:
+            - /url: "#order"
+      - generic [ref=e325]:
+        - generic [ref=e326]: © 2026 Petit Paris
+        - generic [ref=e327]: By Pastry Chef Sahil
+        - generic [ref=e328]:
+          - link "Contact" [ref=e329] [cursor=pointer]:
+            - /url: "#contact"
+          - text: ·
+          - link "FAQ" [ref=e330] [cursor=pointer]:
+            - /url: "#faq"
